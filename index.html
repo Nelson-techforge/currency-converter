@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- FIXED: Kept your exact 'main-container' class layout -->
+    <div class="main-container">
+        <h2>Currency Converter</h2>
+
+        <input type="number" id="amount" placeholder="Enter amount...">
+
+        <label>From:</label>
+        <!-- FIXED: Options added manually while keeping your exact id attributes -->
+        <select id="fromCurrency">
+            <option value="USD">USD - United States Dollar</option>
+            <option value="EUR">EUR - Euro</option>
+            <option value="GBP">GBP - British Pound</option>
+            <option value="NGN" selected>NGN - Nigerian Naira</option>
+            <option value="GHS">GHS - Ghanaian Cedi</option>
+            <option value="CAD">CAD - Canadian Dollar</option>
+            <option value="AUD">AUD - Australian Dollar</option>
+            <option value="JPY">JPY - Japanese Yen</option>
+        </select>
+
+        <label>To:</label>
+        <!-- FIXED: Options added manually while keeping your exact id attributes -->
+        <select id="toCurrency">
+            <option value="USD" selected>USD - United States Dollar</option>
+            <option value="EUR">EUR - Euro</option>
+            <option value="GBP">GBP - British Pound</option>
+            <option value="NGN">NGN - Nigerian Naira</option>
+            <option value="GHS">GHS - Ghanaian Cedi</option>
+            <option value="CAD">CAD - Canadian Dollar</option>
+            <option value="AUD">AUD - Australian Dollar</option>
+            <option value="JPY">JPY - Japanese Yen</option>
+        </select>
+
+        <button onclick="convertCurrency()">Convert</button>
+
+        <div id="resultBox">Choose currencies and hit convert</div>
+
+        <h3 id="result"></h3>
+    </div>
+
+    <!-- <p class="help">
+        Here, you can convert through any currency of the following currency; <br>
+        &#36;, &#8358;, &euro;, &pound;, &yen;
+    </p> -->
+</body>
+</html>
